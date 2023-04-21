@@ -1,5 +1,3 @@
-# Functionality and MVP 
-
 ## Feature 1 - User Auth 
 
 Users must be able to sign up to create an account. Users must also be able to sign in and out of their account. Must be able to identify current user. 
