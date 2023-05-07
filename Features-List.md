@@ -18,9 +18,9 @@ Users can create, read, update, and destroy study sessions.
 - Update - A study session creator will be able to change the details of their study session (date and time, number of people attending, etc). 
 - Destroy - A study creator will be able to delete their study session. 
 
-## Feature 5 - Notifications 
+## Feature 5 - Upcoming Events 
 
-Users will be notified when someone has requested to join their study session (if the user is the creator of the session). Users who requested to join a session will be notified if their request was accepted by the session creator. 
+Users will be able to see upcoming events they have created or joined. They can also also mark each or all upcoming events as read, and will persist on refresh.
 
 ## Bonus Features
 
